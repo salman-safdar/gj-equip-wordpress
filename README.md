@@ -1,0 +1,1 @@
+# gj-equip-wordpress
